@@ -2,7 +2,7 @@
 
 Research snapshot as of November 26, 2026. Initial market is U.S. adults considering a job change, move or first home purchase over the next year. Their immediate question is often when an option starts paying off and which assumptions could reverse the result. Validate whether one tool across three decisions improves understanding or repeat use.
 
-| Competitor | What users can do | What FutureMe should test |
+| Competitor | What users can do | What LifeFork should test |
 | --- | --- | --- |
 | NerdWallet cost of living | Compare cities and equivalent salaries using indexed costs | Compare actual offers and household budgets, including a one-time move and its payback |
 | NerdWallet rent vs. buy | Model buying and renting with economic assumptions | Make the monthly timeline and inputs that flip the outcome easy to inspect |
@@ -14,7 +14,7 @@ Sources: [NerdWallet cost of living](https://www.nerdwallet.com/cost-of-living-c
 
 ## Naming and clearance
 
-FutureMe is a working title. FutureMe.org and an existing App Store listing use the identical name for future letters. Preliminary U.S. screening surfaced [registration 6459521, serial 90133316](https://trademarks.justia.com/901/33/futureme-90133316.html) for scheduled email, and [serial 98346034](https://furm.com/trademarks/futureme-98346034) for services including financial well-being education. A third exact-name record [serial 99531492](https://trademarks.justia.com/995/31/futureme-99531492.html) lists smart mirror touchscreens. Confirm live status, ownership and goods or services in [USPTO search](https://tmsearch.uspto.gov/) and have counsel assess similarity and related services before adopting a public name.
+LifeFork is the project name. Trademark and domain screening for LifeFork is pending. FutureMe was the original working title. FutureMe.org and an existing App Store listing use the identical name for future letters. Preliminary U.S. screening surfaced [registration 6459521, serial 90133316](https://trademarks.justia.com/901/33/futureme-90133316.html) for scheduled email, and [serial 98346034](https://furm.com/trademarks/futureme-98346034) for services including financial well-being education. A third exact-name record [serial 99531492](https://trademarks.justia.com/995/31/futureme-99531492.html) lists smart mirror touchscreens. Confirm live status, ownership and goods or services in [USPTO search](https://tmsearch.uspto.gov/) and have counsel assess similarity and related services before adopting a public name.
 
 | Domain | Finding |
 | --- | --- |
@@ -22,7 +22,7 @@ FutureMe is a working title. FutureMe.org and an existing App Store listing use 
 | futureme.com | Registered, [Verisign RDAP](https://rdap.verisign.com/com/v1/domain/futureme.com) |
 | futureme.app | Registered, [Google Registry RDAP](https://pubapi.registry.google/rdap/domain/futureme.app) |
 
-Names for a screening shortlist: PathLedger, TurningPoint Studio and ChoiceHorizon. No availability or clearance claim for candidates. Screen exact and similar names across classes relevant to downloadable apps, SaaS and financial education, as applicable. Search app stores, common-law uses and social handles, then confirm short-listed domains via [ICANN Lookup](https://lookup.icann.org/) and registrar. Owner approves purchases, filings and public branding.
+Backup names for screening: PathLedger, TurningPoint Studio and ChoiceHorizon. No availability or clearance claim for candidates. Screen exact and similar names across classes relevant to downloadable apps, SaaS and financial education, as applicable. Search app stores, common-law uses and social handles, then confirm short-listed domains via [ICANN Lookup](https://lookup.icann.org/) and registrar. Owner approves purchases, filings and public branding.
 
 ## Revenue hypotheses
 

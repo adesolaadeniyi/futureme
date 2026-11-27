@@ -68,7 +68,7 @@ export default function Simulator() {
   }
   return <>
     <header className="top"><div className="wrap top-inner">
-      <div className="brand"><span className="logo" aria-hidden="true">✦</span> FutureMe</div>
+      <div className="brand"><span className="logo" aria-hidden="true">✦</span> LifeFork</div>
       <span className="version">Private prototype <span>v0.1</span></span>
     </div></header>
     <main className="wrap">
@@ -123,7 +123,7 @@ export default function Simulator() {
           <details><summary>How this estimate works</summary><p>{descriptions[kind]} First catch-up shows the first month the alternative reaches the baseline after trailing. All figures are illustrative nominal USD estimates.</p></details>
         </section>
       </div>
-      <footer><span>FutureMe</span><span>Inputs stay in this tab. Reloading resets them.</span></footer>
+      <footer><span>LifeFork</span><span>Inputs stay in this tab. Reloading resets them.</span></footer>
     </main>
   </>;
 }
